@@ -1,0 +1,56 @@
+[
+  {
+    "id": "EVM-1",
+    "repository": "benchmarks",
+    "path": "data/factory.json",
+    "kind": "local measurement",
+    "method": "Compare gas deltas within the paired run.",
+    "excluded": "Runtime identity on any public chain",
+    "sha256": "795d9c1d455a3997a457a8c5a66100efa656b1b1c2a7e93dd05ad9d440c7f39e"
+  },
+  {
+    "id": "EVM-2",
+    "repository": "benchmarks",
+    "path": "data/batches.json",
+    "kind": "local measurement",
+    "method": "Sum the first N singles and divide batch gas by N.",
+    "excluded": "An individual payment at batch mean cost",
+    "sha256": "0ee94d3f5ebf1a9cd5e725e67d30545e5ef74bfd190c58e38aeabec57f20346e"
+  },
+  {
+    "id": "STATE-1",
+    "repository": "benchmarks",
+    "path": "data/rollback.json",
+    "kind": "negative observation",
+    "method": "Restore both copies in the reasoning model.",
+    "excluded": "Guaranteed global signer freshness",
+    "sha256": "8b5d20dd6a7094435c5c6527d4bb76215ac08f787be6a95c745ade8ca668ca4a"
+  },
+  {
+    "id": "BTC-1",
+    "repository": "research",
+    "path": "bitcoin/pqsb/verify.py",
+    "kind": "counterexample",
+    "method": "Compare visible tuples with private use toggled.",
+    "excluded": "A claim about every possible Bitcoin design",
+    "sha256": "bd26ba5a54502549616e4eb0d07b992e62bc51114f8a977779c0571a98632578"
+  },
+  {
+    "id": "SOL-1",
+    "repository": "quantum-vault",
+    "path": "solana/data/agave5.json",
+    "kind": "redacted local observation",
+    "method": "Check ordered roles and rejection labels.",
+    "excluded": "Independent ledger replay or multiple hops",
+    "sha256": "cce83ad291f31f288ad42bf6c990d04d418273de97e73777e152ffa4216d5fe2"
+  },
+  {
+    "id": "SEED-1",
+    "repository": "recovery",
+    "path": "vectors.json",
+    "kind": "executable example",
+    "method": "Recompute identities from zero test entropy.",
+    "excluded": "Automatic discovery across arbitrary wallets",
+    "sha256": "c2db87bf5c0ad0c05e5ce3ca3a9731bb49ff57e94bc23d8a5e0b1383edd07984"
+  }
+]
